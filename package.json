@@ -1,0 +1,12 @@
+﻿{
+  "name": "task-tracker-cli",
+  "version": "1.0.0",
+  "description": "A simple CLI task tracker",
+  "type": "module",
+  "bin": {
+    "task-cli": "./index.js"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}

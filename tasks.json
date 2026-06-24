@@ -1,0 +1,37 @@
+[
+  {
+    "id": 2,
+    "description": "Read book",
+    "status": "done",
+    "createdAt": "2026-06-24T06:24:36.013Z",
+    "updatedAt": "2026-06-24T06:24:59.704Z"
+  },
+  {
+    "id": 4,
+    "description": "Interactive Task 1",
+    "status": "done",
+    "createdAt": "2026-06-24T06:39:32.089Z",
+    "updatedAt": "2026-06-24T06:49:32.736Z"
+  },
+  {
+    "id": 5,
+    "description": "Clean the house",
+    "status": "todo",
+    "createdAt": "2026-06-24T06:39:40.293Z",
+    "updatedAt": "2026-06-24T06:39:40.293Z"
+  },
+  {
+    "id": 6,
+    "description": "Clean the house",
+    "status": "todo",
+    "createdAt": "2026-06-24T06:40:03.523Z",
+    "updatedAt": "2026-06-24T06:40:03.523Z"
+  },
+  {
+    "id": 7,
+    "description": "Testing Tracker CLI",
+    "status": "in-progress",
+    "createdAt": "2026-06-24T06:41:30.317Z",
+    "updatedAt": "2026-06-24T06:42:48.817Z"
+  }
+]
